@@ -12,4 +12,4 @@ Two years on, Pandore Associates is 16 people, its main account nearly quadruple
 - **Read the documents before building RAG.** Ours weren't reliable enough. We designed an ontology instead.
 - **Measure the work before automating it.** Without a baseline, there's no ROI to prove.
 
-Python, SQL, Docker, MLflow, Azure, AWS · [LinkedIn](https://www.linkedin.com/in/mahmoud-kobbi/)
+Python, SQL, Docker, MLflow, Azure · [LinkedIn](https://www.linkedin.com/in/mahmoud-kobbi/)
