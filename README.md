@@ -8,7 +8,7 @@ Two years on, Pandore Associates is 16 people, its main account nearly quadruple
 
 - **Map the process before adding agents.** One customer's process came down to 5 steps. We went from 25 agents to 11.
 - **Test every step, not only the answer.** Otherwise, you know that something failed, but not where.
-- **Use rules where rules will do.** Our MCP server struggled to keep its database connection, so we replaced it with approved queries.
+- **Know what the data means before connecting an agent to it.** Ours was poorly documented, so we replaced MCP with approved SQL queries.
 - **Read the documents before building RAG.** Ours weren't reliable enough. We designed an ontology instead.
 - **Measure the work before automating it.** Without a baseline, there's no ROI to prove.
 
