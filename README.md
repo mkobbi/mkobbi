@@ -1,16 +1,15 @@
-### Hi there 👋
+# Mahmoud Kobbi
 
-<!--
-**mkobbi/mkobbi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+After six years at IBM, I left to be the first hire at a boutique AI firm. I was betting that AI pays off only inside the customer's business, built alongside the people who do the work.
 
-Here are some ideas to get you started:
+Two years on, Pandore Associates is 16 people, its main account nearly quadrupled in 2026, and the agentic system I led the turnaround of runs in 5 countries. I'm the CTO: I build with customers and run everything technical, from internal IT to research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What the bet has taught me
+
+- **Map the process before adding agents.** One customer's process came down to 5 steps. We went from 25 agents to 11.
+- **Test every step, not only the answer.** Otherwise you know it failed, but not where.
+- **Use rules where rules will do.** Our MCP server struggled to keep its database connection, so we replaced it with approved queries.
+- **Read the documents before building RAG.** Ours weren't reliable enough. We designed an ontology instead.
+- **Measure the work before automating it.** Without a baseline, there's no ROI to prove.
+
+Python, SQL, Docker, MLflow, Azure, AWS · [LinkedIn](https://www.linkedin.com/in/mahmoud-kobbi/)
